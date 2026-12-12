@@ -12,6 +12,14 @@
     "hyprland/workspaces": {
         "on-click": "activate",
         "sort-by-number": true,
+        "format": "{name} {windows}",
+        "workspace-taskbar": {
+            "enable": true,
+            "update-active-window": true,
+            "format": "{icon}",
+            "icon-size": 18,
+            "on-click-window": "activate",
+        }
     },
     "hyprland/submap": {
         "format": "Submap: {}",
@@ -49,6 +57,7 @@
         "format-plugged": "{capacity}% ",
         "format-alt": "{time} {icon}",
         "format-warning": "{time} left",
+        "format-critical": "{time} left {icon}",
         "format-icons": ["", "", "", "", ""]
     },
     "network": {
